@@ -1,0 +1,157 @@
+/* Grimoire de Markov — generated from tokens.json */
+:root, [data-theme="nuit"] {
+  --fond: #141526;
+  --fond-eleve: #1e2038;
+  --parchemin: #ead9b4;
+  --encre: #f1e8d4;
+  --encre-douce: #b9ae97;
+  --encre-parchemin: #2b1f13;
+  --encre-parchemin-douce: #5a4630;
+  --bougie: #ffc15e;
+  --bougie-texte: #ffc15e;
+  --sur-bougie: #1d1408;
+  --chapeau: #2e3768;
+  --argile: #c8743a;
+  --sceau: #8e2a22;
+  --sur-sceau: #f6e7c8;
+  --filet: #3a3a5c;
+  --focus: #ffc15e;
+  --font-display: "Cinzel", "Trajan Pro", Georgia, serif;
+  --font-serif: "Alegreya", Georgia, serif;
+  --font-sans: "Alegreya Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Menlo, monospace;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-arche: 180px;
+  --ombre-carte: 0 18px 40px rgba(0,0,0,0.45);
+  --lueur-bougie: 0 0 32px rgba(255,193,94,0.35);
+}
+[data-theme="parchemin"] {
+  --fond: #f2e6c9;
+  --fond-eleve: #f9f0da;
+  --parchemin: #e3cb98;
+  --encre: #2b1f13;
+  --encre-douce: #5f4b33;
+  --encre-parchemin: #2b1f13;
+  --encre-parchemin-douce: #5a4630;
+  --bougie: #ffc15e;
+  --bougie-texte: #8a5a00;
+  --sur-bougie: #1d1408;
+  --chapeau: #2e3768;
+  --argile: #a85a24;
+  --sceau: #8e2a22;
+  --sur-sceau: #f6e7c8;
+  --filet: #c8b183;
+  --focus: #8a5a00;
+}
+
+/* Grimoire de Markov — composants des pages (préfixe gr-). Dépend de tokens.css et des polices Google :
+   Cinzel 600/700, Alegreya 400/400i/700, Alegreya Sans 500/700, JetBrains Mono 400. */
+
+/* ---------- Page ---------- */
+.gr-page{margin:0;background-color:var(--fond);color:var(--encre);font:400 19px/30px var(--font-serif);
+  background-image:
+    radial-gradient(ellipse 60% 40% at 50% 0%, rgba(255,193,94,.16), rgba(255,193,94,0) 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='%23ffc15e'%3E%3Ccircle cx='18' cy='30' r='1' opacity='.55'/%3E%3Ccircle cx='130' cy='14' r='.8' opacity='.35'/%3E%3Ccircle cx='200' cy='90' r='1.2' opacity='.45'/%3E%3Ccircle cx='70' cy='150' r='.7' opacity='.3'/%3E%3Ccircle cx='170' cy='200' r='1' opacity='.4'/%3E%3Ccircle cx='40' cy='220' r='.8' opacity='.3'/%3E%3C/g%3E%3C/svg%3E");
+  -webkit-font-smoothing:antialiased}
+[data-theme="parchemin"] .gr-page,[data-theme="parchemin"].gr-page{background-image:radial-gradient(ellipse 60% 40% at 50% 0%, rgba(200,116,58,.12), rgba(200,116,58,0) 70%)}
+.gr-livre{max-width:720px;margin:0 auto;padding:var(--space-8) var(--space-4) var(--space-12)}
+.gr-page a{color:var(--bougie-texte);text-underline-offset:3px}
+.gr-page :focus-visible{outline:2px solid var(--focus);outline-offset:2px;border-radius:var(--radius-sm)}
+.gr-page code{font:14px var(--font-mono);background:rgba(255,193,94,.12);padding:1px 6px;border-radius:var(--radius-sm)}
+
+/* ---------- En-tête ---------- */
+.gr-chapeau-texte{font:700 13px/16px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--bougie-texte);margin:0 0 var(--space-3)}
+.gr-titre{font:700 42px/48px var(--font-display);letter-spacing:.01em;margin:0 0 var(--space-4);color:var(--encre);text-wrap:balance}
+.gr-accroche{font:italic 400 21px/32px var(--font-serif);color:var(--encre-douce);margin:0 0 var(--space-8)}
+.gr-titre-2{font:700 26px/32px var(--font-display);color:var(--bougie-texte);margin:var(--space-12) 0 var(--space-4);display:flex;gap:var(--space-3);align-items:baseline}
+.gr-titre-2 .gr-num{font:700 15px/1 var(--font-display);color:var(--sur-bougie);background:var(--bougie);border-radius:50%;width:32px;height:32px;display:inline-grid;place-items:center;flex:none;transform:translateY(-3px);box-shadow:var(--lueur-bougie)}
+
+/* Cadre cintré, comme les fenêtres du bureau de Markov */
+.gr-arche{margin:0 0 var(--space-8);padding:8px;border-radius:var(--radius-arche) var(--radius-arche) var(--radius-md) var(--radius-md);
+  background:var(--chapeau);box-shadow:0 0 0 1px var(--bougie-texte), var(--ombre-carte)}
+.gr-arche img{display:block;width:100%;height:auto;aspect-ratio:768/900;object-fit:cover;object-position:50% 50%;border-radius:calc(var(--radius-arche) - 8px) calc(var(--radius-arche) - 8px) 6px 6px}
+.gr-arche figcaption{font:italic 15px/22px var(--font-serif);color:var(--sur-sceau);text-align:center;padding:var(--space-2) var(--space-4) 2px}
+
+/* ---------- Ornement ---------- */
+.gr-ornement{border:0;height:24px;margin:var(--space-12) auto;max-width:360px;color:var(--bougie-texte);
+  background:no-repeat center/100% 24px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 360 24'%3E%3Cg fill='none' stroke='%23ffc15e' stroke-width='1.2'%3E%3Cpath d='M0 12h150M210 12h150'/%3E%3Cpath d='M180 3l9 9-9 9-9-9z'/%3E%3Cpath d='M160 12l6-4 6 4-6 4zM188 12l6-4 6 4-6 4z' opacity='.6'/%3E%3C/g%3E%3Ccircle cx='180' cy='12' r='2' fill='%23ffc15e'/%3E%3C/svg%3E")}
+[data-theme="parchemin"] .gr-ornement{filter:brightness(.55) saturate(1.2)}
+
+/* ---------- Raccourci (ruban) ---------- */
+.gr-raccourci{display:flex;align-items:center;justify-content:space-between;gap:var(--space-4);text-decoration:none;
+  background:var(--chapeau);color:var(--sur-sceau)!important;padding:var(--space-3) var(--space-6) var(--space-3) var(--space-4);
+  clip-path:polygon(0 0,100% 0,calc(100% - 14px) 50%,100% 100%,0 100%);font:700 16px/22px var(--font-sans);margin:0 0 var(--space-2);
+  border-left:4px solid var(--bougie)}
+.gr-raccourci small{font:400 14px/20px var(--font-sans);opacity:.8}
+.gr-raccourci:hover{background:#38427c}
+
+/* ---------- Parchemin ---------- */
+.gr-parchemin{position:relative;background:var(--parchemin);color:var(--encre-parchemin);padding:var(--space-8) var(--space-6);margin:var(--space-6) 0;
+  box-shadow:var(--ombre-carte);
+  -webkit-mask:linear-gradient(#000,#000) center/100% calc(100% - 18px) no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M0 10V5 Q8 2 16 4 T34 3 T52 5 T70 2.5 T88 4.5 T106 3 T120 5V10Z'/%3E%3C/svg%3E") top/120px 10px repeat-x, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M0 0V5 Q9 8 18 6 T36 7 T54 5 T72 7.5 T90 5.5 T108 7 T120 5V0Z'/%3E%3C/svg%3E") bottom/120px 10px repeat-x;
+          mask:linear-gradient(#000,#000) center/100% calc(100% - 18px) no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M0 10V5 Q8 2 16 4 T34 3 T52 5 T70 2.5 T88 4.5 T106 3 T120 5V10Z'/%3E%3C/svg%3E") top/120px 10px repeat-x, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 10'%3E%3Cpath d='M0 0V5 Q9 8 18 6 T36 7 T54 5 T72 7.5 T90 5.5 T108 7 T120 5V0Z'/%3E%3C/svg%3E") bottom/120px 10px repeat-x}
+.gr-parchemin p{margin:0 0 var(--space-4)}.gr-parchemin p:last-child{margin:0}
+.gr-parchemin .gr-lettrine::first-letter{float:left;font:700 64px/52px var(--font-display);color:var(--chapeau);padding:6px 10px 0 0}
+.gr-parchemin .gr-a-retenir{font:700 13px/16px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--encre-parchemin-douce);display:block;margin-bottom:var(--space-2)}
+
+/* ---------- Étapes ---------- */
+.gr-etapes{list-style:none;counter-reset:etape;padding:0;margin:var(--space-6) 0}
+.gr-etapes>li{counter-increment:etape;position:relative;padding:0 0 var(--space-6) 64px;min-height:44px}
+.gr-etapes>li::before{content:counter(etape, upper-roman);position:absolute;left:0;top:-2px;width:44px;height:44px;border-radius:50%;
+  display:grid;place-items:center;background:var(--bougie);color:var(--sur-bougie);font:700 16px/1 var(--font-display);box-shadow:var(--lueur-bougie)}
+.gr-etapes>li:not(:last-child)::after{content:"";position:absolute;left:21px;top:48px;bottom:6px;width:2px;background:repeating-linear-gradient(var(--bougie-texte) 0 6px,transparent 6px 12px);opacity:.5}
+.gr-etapes strong{color:var(--encre)}
+
+/* ---------- Prompt à copier ---------- */
+.gr-prompt{position:relative;background:var(--fond-eleve);border:1px solid var(--filet);border-radius:var(--radius-md);margin:var(--space-6) 0;box-shadow:var(--ombre-carte)}
+.gr-prompt::before,.gr-prompt::after{content:"";position:absolute;width:28px;height:28px;border:2px solid var(--bougie-texte);pointer-events:none}
+.gr-prompt::before{top:-5px;left:-5px;border-right:0;border-bottom:0;border-top-left-radius:var(--radius-md)}
+.gr-prompt::after{bottom:-5px;right:-5px;border-left:0;border-top:0;border-bottom-right-radius:var(--radius-md)}
+.gr-prompt-tete{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-4) var(--space-6);border-bottom:1px solid var(--filet);flex-wrap:wrap}
+.gr-prompt-titre{font:700 13px/16px var(--font-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--bougie-texte)}
+.gr-prompt-sous{display:block;font:400 14px/20px var(--font-sans);letter-spacing:0;text-transform:none;color:var(--encre-douce);margin-top:2px}
+.gr-prompt pre{margin:0;padding:var(--space-6);white-space:pre-wrap;word-wrap:break-word;font:400 14px/23px var(--font-mono);color:var(--encre);max-height:360px;overflow:auto}
+.gr-prompt.gr-ouvert pre{max-height:none}
+.gr-prompt-pied{display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);padding:var(--space-3) var(--space-6) var(--space-4);border-top:1px solid var(--filet)}
+.gr-lien-bouton{background:none;border:0;padding:0;font:700 15px/20px var(--font-sans);color:var(--bougie-texte);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+
+/* ---------- Boutons ---------- */
+.gr-sceau,.gr-bouton{display:inline-flex;align-items:center;gap:var(--space-2);height:40px;padding:0 var(--space-4) 0 6px;border:0;border-radius:var(--radius-lg);
+  font:700 16px/20px var(--font-sans);cursor:pointer;text-decoration:none;transition:box-shadow .2s}
+.gr-sceau{background:var(--sceau);color:var(--sur-sceau)}
+.gr-sceau::before{content:"";width:28px;height:28px;border-radius:50%;flex:none;
+  background:radial-gradient(circle at 40% 35%, rgba(255,255,255,.22), rgba(255,255,255,0) 60%), #74201a;box-shadow:inset 0 0 0 2px rgba(246,231,200,.35)}
+.gr-bouton,.gr-page a.gr-bouton{background:var(--bougie);color:var(--sur-bougie);padding:0 var(--space-6)}
+.gr-sceau:hover,.gr-bouton:hover{box-shadow:var(--lueur-bougie)}
+.gr-sceau[data-fait]::before{background:#74201a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 28'%3E%3Cpath d='M8 14.5l4 4 8-9' fill='none' stroke='%23f6e7c8' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+
+/* ---------- Mise en garde ---------- */
+.gr-garde{display:grid;grid-template-columns:40px 1fr;gap:var(--space-4);align-items:start;background:var(--fond-eleve);border:1px solid var(--sceau);border-radius:var(--radius-md);padding:var(--space-4) var(--space-6) var(--space-4) var(--space-4);margin:var(--space-6) 0}
+.gr-garde::before{content:"!";width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--sceau);color:var(--sur-sceau);font:700 22px/1 var(--font-display)}
+.gr-garde p{margin:0;font-size:17px;line-height:27px}
+.gr-garde strong{color:var(--encre)}
+
+/* ---------- Parole de Markov ---------- */
+.gr-markov{display:grid;grid-template-columns:64px 1fr;gap:var(--space-4);align-items:center;margin:var(--space-8) 0}
+.gr-markov img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px var(--bougie-texte)}
+.gr-markov blockquote{margin:0;font:italic 400 20px/30px var(--font-serif);color:var(--encre)}
+.gr-markov cite{display:block;font:700 13px/16px var(--font-sans);letter-spacing:.12em;text-transform:uppercase;font-style:normal;color:var(--encre-douce);margin-top:var(--space-1)}
+
+/* ---------- Pied ---------- */
+.gr-pied{margin-top:var(--space-12);padding-top:var(--space-8);border-top:1px solid var(--filet);text-align:center;font:400 15px/24px var(--font-sans);color:var(--encre-douce)}
+.gr-pied .gr-bouton{margin:var(--space-4) 0}
+
+@media (max-width:560px){.gr-titre{font-size:32px;line-height:38px}.gr-titre-2{font-size:22px;line-height:28px}.gr-parchemin{padding:var(--space-6) var(--space-4)}.gr-prompt pre{padding:var(--space-4)}.gr-etapes>li{padding-left:56px}}
+@media (prefers-reduced-motion:reduce){.gr-sceau,.gr-bouton{transition:none}}
+
+/* aperçus du design system */
+.ds-apercu{padding:var(--space-6);background:var(--fond)}
