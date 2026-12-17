@@ -12,13 +12,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@500;700&family=Cinzel:wght@600;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/grimoire.css">
 </head>
-<body class="gr-page">
+<body class="gr-page" style="--teinte:#3fbf9a">
 <main class="gr-livre">
 <p class="gr-chapeau-texte">Grimoire de Markov · Fiche VI · Les skills</p>
 <h1 class="gr-titre">Arrête de tout réexpliquer à ton IA</h1>
 <p class="gr-accroche">Tu as vu Creo crouler sous les parchemins. Voici comment écrire ta méthode une seule fois, pour que l'IA la ressorte toute seule.</p>
 <a class="gr-raccourci" href="#prompt"><span>Pressé ? Copie directement le prompt<br><small>Il guide ton IA pour tout faire avec toi</small></span><span aria-hidden="true">↓</span></a>
-<figure class="gr-arche"><img src="../assets/img/skill-creo.jpg" alt="Creo, le golem d'argile, épuisé devant une pile de parchemins identiques" width="768" height="900"><figcaption>Creo, à la centième explication du même compte rendu.</figcaption></figure>
+<figure class="gr-arche"><span class="gr-halo" aria-hidden="true"><span class="gr-flou"><span class="gr-anneau"></span></span><span class="gr-anneau"></span><i></i><i></i><i></i><i></i><i></i></span><img src="../assets/img/skill-creo.jpg" alt="Creo, le golem d'argile, épuisé devant une pile de parchemins identiques" width="768" height="900"><figcaption>Creo, à la centième explication du même compte rendu.</figcaption></figure>
 <section><h2 class="gr-titre-2"><span class="gr-num">1</span>Un skill, c'est quoi ?</h2>
 <div class="gr-parchemin"><p class="gr-lettrine">Une fiche de méthode que tu donnes une fois pour toutes à ton IA : ton format, tes étapes, un exemple de bon résultat. Concrètement, c'est un petit dossier qui contient un fichier texte nommé <code>SKILL.md</code>.</p><p>Sans skill, chaque conversation repart de zéro et tu réexpliques tout. Avec un skill, l'IA ressort ta méthode quand elle en a besoin.</p></div></section>
 <hr class="gr-ornement">
@@ -29,7 +29,7 @@
 <p>Ça marche le mieux avec Claude, qui a inventé ce format : les Skills et la création de fichiers doivent être activés dans ses réglages (le prompt te guide). Avec ChatGPT ou Gemini, l'IA utilisera son équivalent le plus proche : GPT personnalisé, Gem ou instructions de projet.</p><div class="gr-garde"><p><strong>Ne télécharge pas de skills au hasard.</strong> Un skill peut contenir des instructions et du code que ton IA exécutera. N'installe que ce que tu as lu ou écrit toi-même.</p></div></section>
 <hr class="gr-ornement">
 <section><h2 class="gr-titre-2"><span class="gr-num">4</span>Le prompt à donner à ton IA</h2>
-<p>Il fait tout avec toi : il trouve la tâche que tu répètes, écrit le skill, l'installe dans ton outil, branche un connecteur si besoin (mails, agenda, Drive), propose une tâche programmée et le teste. Une étape à la fois.</p><div class="gr-prompt" id="prompt">
+<p>Il fait tout avec toi : il trouve la tâche que tu répètes, écrit le skill, l'installe dans ton outil, branche un connecteur si besoin (mails, agenda, Drive), propose une tâche programmée et le teste. Une étape à la fois.</p><div class="gr-prompt" id="prompt"><span class="gr-halo" aria-hidden="true"><span class="gr-flou"><span class="gr-anneau"></span></span><span class="gr-anneau"></span><i></i><i></i><i></i><i></i><i></i></span>
 <div class="gr-prompt-tete"><span class="gr-prompt-titre">Le prompt qui t'accompagne de A à Z<span class="gr-prompt-sous">Colle-le dans ChatGPT, Claude, Gemini ou une autre IA : elle te guide étape par étape.</span></span><button class="gr-sceau" data-copier type="button">Copier le prompt</button></div>
 <pre>Tu vas m'accompagner pas à pas, comme un formateur patient, pour créer mon premier « skill » (une fiche de méthode réutilisable) et l'utiliser vraiment. Je débute : explique simplement, sans jargon, et vérifie que j'ai réussi chaque étape avant de passer à la suivante.
 
